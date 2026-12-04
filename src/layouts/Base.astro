@@ -111,7 +111,6 @@ const gscVerification = import.meta.env.PUBLIC_GSC_VERIFICATION || undefined;
     <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:image:alt" content={ogImageAlt} />
     {gscVerification && <meta name="google-site-verification" content={gscVerification} />}
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/power-grotesk-regular.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/hanken-grotesk-latin.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/fk-raster-roman-compact.woff2" />
     {/** Departure Mono is fallback-only (`src: local()` first, per PROGRESS 2026-11-11) — deliberately NOT preloaded (T-4). */}

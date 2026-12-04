@@ -2,7 +2,7 @@
    Brand font aliases (post-KH swap, FONT-SWAP-PROMPT Option A; display
    roles moved to FK Raster by owner decision, 2026-11-11).
    Legacy token names (in global.css) now point to:
-     --font-neuePower → "Power Grotesk" (headings/UI/buttons)
+     --font-neuePower → "Hanken Grotesk" (headings/UI/buttons)
      --font-nohemi    → "Hanken Grotesk" (body)
      --font-offBit    → "FK Raster Roman Compact" (giant display/numerals)
      --font-offBit101 → "FK Raster Roman Compact" (display, "Begin your",
@@ -1387,7 +1387,7 @@ a.structure-footer__link:hover {
 /* ==========================================================================
    Testimonials — architectural spotlight (tst-*)
    Direction 1 (2026-11-14 upgrade): framed burgundy band with subtle 25px
-   grid, Power Grotesk quote typography + FK Raster display numeral/glyph, Warm
+   grid, Hanken Grotesk quote typography + FK Raster display numeral/glyph, Warm
    Beige attribution plinth, full-width rail without company clipping, and
    <=1023px unified horizontal scroll-snap strip.
    ========================================================================== */
@@ -2999,8 +2999,8 @@ cal-modal-box iframe {
 /* ============================================================
    B4 (CLS-01) — metric-matched fallback faces
    FK Raster had no fallback face at all, and the template's
-   Arial-metric fallback faces ("Power Grotesk Fallback",
-   "Hanken Fallback") are inert on machines without Arial
+   Arial-metric fallback faces ("Hanken Fallback") are inert on
+   machines without Arial
    (local("Arial") fails -> system-ui -> re-wrap on font load).
    Re-declaring the same descriptors later in the cascade wins
    the face tie-break and adds Liberation Sans (Arial-metric)
@@ -3017,17 +3017,6 @@ cal-modal-box iframe {
   ascent-override: 103%;
   descent-override: 31.69%;
   line-gap-override: 0%;
-}
-@font-face {
-  font-family: "Power Grotesk Fallback";
-  src: local("Arial"), local("Liberation Sans");
-  font-display: swap;
-  font-weight: 400 800;
-  font-style: normal;
-  size-adjust: 100.34%;
-  ascent-override: 79.73%;
-  descent-override: 19.93%;
-  line-gap-override: 19.93%;
 }
 @font-face {
   font-family: "Hanken Fallback";
