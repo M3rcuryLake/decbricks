@@ -9,6 +9,8 @@
  *    was "We do not use analytics or advertising cookies" — the launch-blocking
  *    A11 disclosure fix) and the matching §3/§4/§5/§7 analytics mentions added;
  * 3. §5 retention aligned to Formspark's actual storage model.
+ * Updated 2026-12-08 to reflect Decbricks' status as a Limited Liability
+ * Partnership (LLP) in Terms §1, Terms preamble, and Privacy §1.
  * The docx source copy has NOT been regenerated (owner deploys legal edits from
  * code); this file is the operative legal text.
  * Only `intro` (`ServicesHero.astro`) and the opening Terms `preamble` in
@@ -54,7 +56,7 @@ const TERMS: LegalSection[] = [
     "id": "about-decbricks",
     "heading": "1. About Decbricks",
     "body": [
-      "\"Decbricks\", \"we\", \"us\" and \"our\" mean the founders of Decbricks, based in Chennai, India, who operate the website decbricks.com.",
+      "\"Decbricks\", \"we\", \"us\" and \"our\" mean Decbricks LLP, a Limited Liability Partnership registered in India and based in Chennai, India, which operates the website decbricks.com.",
       "We provide technology-driven services and digital solutions, including:"
     ],
     "bullets": [
@@ -301,7 +303,7 @@ const PRIVACY: LegalSection[] = [
     "id": "who-we-are-and-how-to-reach-us-privacy",
     "heading": "1. Who we are and how to reach us",
     "body": [
-      "\"Decbricks\", \"we\", \"us\" and \"our\" mean the founders of Decbricks, based in Chennai, India, who operate decbricks.com. We decide why and how your personal data is processed, which makes us the Data Fiduciary under the DPDP Act.",
+      "\"Decbricks\", \"we\", \"us\" and \"our\" mean Decbricks LLP, a Limited Liability Partnership registered in India and based in Chennai, India, which operates decbricks.com. We decide why and how your personal data is processed, which makes us the Data Fiduciary under the DPDP Act.",
       "Privacy questions and grievances go to our designated contact (Grievance Contact, Decbricks): 99507 64003, hello@decbricks.com."
     ]
   },
@@ -440,15 +442,15 @@ export const TERMS_DOC: TermsDocument = {
   seoTitle: 'Decbricks Terms of Service and DPDP Privacy Policy',
   seoDescription:
     'Read the Terms of Service and DPDP Act Privacy Policy governing decbricks.com, project proposals, payments, intellectual property and cookies.',
-  updated: "16th November, 2026",
+  updated: "8th December, 2026",
   intro: "Welcome to Decbricks. These Terms of Service govern your access to and use of the Decbricks website, services and digital solutions. By accessing our website or engaging our services, you agree to the terms below. If you do not agree, please do not use the website or submit enquiries through it.",
-  preamble: ["Decbricks is an Indian business and these Terms are governed by Indian law, wherever you are located. Section 17 adds a few points for clients and visitors outside India."],
+  preamble: ["Decbricks LLP is a Limited Liability Partnership registered in India, and these Terms are governed by Indian law, wherever you are located. Section 17 adds a few points for clients and visitors outside India."],
   heroHeading: ['Terms', 'Of Service'] as const,
   sections: TERMS,
   privacy: {
     id: 'privacy-policy',
     heading: 'Privacy Policy',
-    updated: "18th November, 2026",
+    updated: "8th December, 2026",
     preamble: ["This policy explains what personal data the Decbricks website collects, why we collect it, and the choices you have. It should be read together with our Terms of Service.", "Decbricks is based in India and handles personal data under Indian law: the Information Technology Act, 2000 and its rules, and the Digital Personal Data Protection Act, 2023 (the \"DPDP Act\") as its provisions come into force. Section 11 explains what this means if you are outside India."],
     sections: PRIVACY,
   },
