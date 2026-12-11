@@ -1,6 +1,5 @@
 import type { ImageMetadata } from 'astro';
 
-import barclays from '../assets/companyLogos/barclays.webp';
 import chargebee from '../assets/companyLogos/chargebee.webp';
 import ey from '../assets/companyLogos/ey.webp';
 import findtern from '../assets/companyLogos/findtern.webp';
@@ -21,7 +20,6 @@ export interface CompanyLogo {
 
 /** Company logo sticker badges displayed in the Home "Our Work" ticker and hover trail. */
 export const COMPANY_LOGOS: readonly CompanyLogo[] = [
-  { id: 'barclays', alt: 'Barclays logo', src: barclays },
   { id: 'ey', alt: 'EY logo', src: ey },
   { id: 'tcs', alt: 'TCS logo', src: tcs },
   { id: 'zoho', alt: 'Zoho logo', src: zoho },
