@@ -47,7 +47,7 @@ const hasFallbackLinks = !!CAL.bookingUrl || !!EMAIL;
 
   <div class:list={['cal-fallback', fallbackVisible ? '' : 'is-hidden']} role="status">
     <p
-      class="cal-fallback__title font-neuePower text-[14px] leading-snug font-medium text-darkPurple uppercase"
+      class="cal-fallback__title font-hanken text-[14px] leading-snug font-medium text-darkPurple uppercase"
       set:html={brandify(hasCal ? 'The booking calendar could not load here.' : 'Online booking is coming soon.')}
     />
     {
@@ -59,7 +59,7 @@ const hasFallbackLinks = !!CAL.bookingUrl || !!EMAIL;
                 href={CAL.bookingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="cal-fallback__link font-neuePower text-[14px] font-medium text-darkPurple"
+                class="cal-fallback__link font-hanken text-[14px] font-medium text-darkPurple"
               >
                 Book a call on Cal.com
                 <span aria-hidden="true"> ↗</span>
@@ -71,7 +71,7 @@ const hasFallbackLinks = !!CAL.bookingUrl || !!EMAIL;
             <li>
               <a
                 href={`mailto:${EMAIL}`}
-                class="cal-fallback__link font-neuePower text-[14px] font-medium text-darkPurple"
+                class="cal-fallback__link font-hanken text-[14px] font-medium text-darkPurple"
               >
                 Email us
               </a>
@@ -81,7 +81,7 @@ const hasFallbackLinks = !!CAL.bookingUrl || !!EMAIL;
       )
     }
     <p
-      class="cal-fallback__help mt-10 font-nohemi text-[13px] leading-[20px] text-darkPurple"
+      class="cal-fallback__help mt-10 font-hanken text-[13px] leading-[20px] text-darkPurple"
       set:html={brandify('Or send the form below. We read every message.')}
     />
   </div>

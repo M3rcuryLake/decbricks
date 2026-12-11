@@ -87,7 +87,7 @@ const groups = [
                       <section id={section.id} aria-labelledby={`${section.id}-heading`} class="legal-section legal-clause">
                         <ClauseHeading
                           id={`${section.id}-heading`}
-                          class={`legal-clauseTitle font-neuePower ${group.kind === 'privacy' ? 'font-medium' : 'font-bold'} text-darkPurple`}
+                          class={`legal-clauseTitle font-hanken ${group.kind === 'privacy' ? 'font-medium' : 'font-bold'} text-darkPurple`}
                         >{section.heading}</ClauseHeading>
                         <div class="mt-10 flex flex-col gap-12 lg:mt-15">
                           {section.body.map((paragraph) => (
@@ -111,7 +111,7 @@ const groups = [
                       <section id={group.id} aria-labelledby={`${group.id}-heading`} class="legal-section legal-privacySection">
                         <h2
                           id={`${group.id}-heading`}
-                          class="legal-privacyTitle font-neuePower font-bold text-darkPurple uppercase"
+                          class="legal-privacyTitle font-hanken font-bold text-darkPurple uppercase"
                         >{group.heading}</h2>
                         {group.updated && (
                           <p class="legal-privacyUpdated">Last Updated: {group.updated}</p>

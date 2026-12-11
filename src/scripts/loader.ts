@@ -176,7 +176,7 @@ export function initLoader(options: LoaderOptions = {}) {
 
   const headings = [...root.querySelectorAll<HTMLElement>('.parts-loaderHeading')];
   const box = root.querySelector<HTMLElement>(':scope > div.border')!;
-  const spans = box.querySelectorAll<HTMLElement>('span.font-offBit');
+  const spans = box.querySelectorAll<HTMLElement>('span.font-display');
   const heightEl = spans[0];
   const widthEl = spans[1]; // readout: height (with arrow icon) then width
   const readout = box.querySelector<HTMLElement>(':scope > div:last-child')!;

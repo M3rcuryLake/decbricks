@@ -1,12 +1,10 @@
 /* ==========================================================================
-   Brand font aliases (post-KH swap, FONT-SWAP-PROMPT Option A; display
-   roles moved to FK Raster by owner decision, 2026-11-11).
-   Legacy token names (in global.css) now point to:
-     --font-neuePower → "Hanken Grotesk" (headings/UI/buttons)
-     --font-nohemi    → "Hanken Grotesk" (body)
-     --font-offBit    → "FK Raster Roman Compact" (giant display/numerals)
-     --font-offBit101 → "FK Raster Roman Compact" (display, "Begin your",
-                        menu, cookie)
+   Brand font tokens (post-KH swap; display roles on FK Raster Roman Compact).
+   Semantic tokens (defined in global.css @layer theme):
+     --font-hanken  → "Hanken Grotesk" (headings/UI/buttons/body)
+     --font-display → "FK Raster Roman Compact" (giant display/numerals)
+     --font-mono    → "Departure Mono" (small mono labels)
+     --font-brand   → "FK Raster Roman Compact" (inline "Decbricks" brand wordmark)
    ---------------------------------------------------------------------------
    FK Raster Roman Compact carries the brand name (`.font-brand`) AND the
    display/numeral role (owner decision 2026-11-11 — supersedes the earlier
@@ -18,7 +16,7 @@
    paragraph spacing.
    -------------------------------------------------------------------------- */
 :root {
-  --font-display: var(--font-offBit);
+  --font-display: "FK Raster Roman Compact", "FK Raster Fallback", "Departure Mono", ui-monospace, monospace;
   /* small mono labels stay on Departure Mono (display is FK Raster now) */
   --font-mono: "Departure Mono", ui-monospace, monospace;
   --font-brand: "FK Raster Roman Compact", "Departure Mono", ui-monospace, monospace;
@@ -91,8 +89,7 @@
    steps keep the raster clean (font's official guidance).
    -------------------------------------------------------------------------- */
 /* Giant ghost numerals in cards/hero: keep the raster face un-decorated. */
-.font-offBit,
-.font-offBit101 {
+.font-display {
   font-feature-settings: normal;
 }
 
@@ -961,7 +958,7 @@ li {
   gap: clamp(16px, 2vw, 24px) clamp(20px, 3vw, 36px);
 }
 .structure-footer__ctaTitle {
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(32px, 4.6vw, 72px);
   line-height: 0.96;
@@ -1058,7 +1055,7 @@ li {
   }
 }
 .structure-footer__link {
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
@@ -1192,7 +1189,7 @@ a.structure-footer__link:hover {
 
 .structure-footer__legal,
 .structure-footer__legal .u-kicker {
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-size: 11px;
   font-weight: 500;
   line-height: 1.4;
@@ -1449,7 +1446,7 @@ a.structure-footer__link:hover {
 }
 .tst-title {
   margin: 10px 0 0;
-  font-family: var(--font-neuePower);
+  font-family: var(--font-hanken);
   font-weight: 700;
   color: var(--brand-on-dark);
   font-size: clamp(28px, 3.2vw, 44px);
@@ -1458,7 +1455,7 @@ a.structure-footer__link:hover {
 }
 .tst-index {
   margin: 0;
-  font-family: var(--font-offBit);
+  font-family: var(--font-display);
   font-size: 22px;
   line-height: 1;
   color: var(--brand-surface-alt);
@@ -1542,7 +1539,7 @@ a.structure-footer__link:hover {
 .tst-quote {
   margin: 0;
   max-width: 36ch;
-  font-family: var(--font-neuePower);
+  font-family: var(--font-hanken);
   font-weight: 500;
   color: var(--brand-on-light);
   font-size: clamp(21px, 2.25vw, 34px);
@@ -1565,7 +1562,7 @@ a.structure-footer__link:hover {
   border-radius: 50%;
   background: var(--brand-on-light);
   color: var(--brand-surface-alt);
-  font-family: var(--font-neuePower);
+  font-family: var(--font-hanken);
   font-weight: 500;
   font-size: 15px;
   display: grid;
@@ -1578,7 +1575,7 @@ a.structure-footer__link:hover {
 .tst-who b {
   display: block;
   color: var(--brand-on-light);
-  font-family: var(--font-neuePower);
+  font-family: var(--font-hanken);
   font-size: 15px;
   font-weight: 500;
   line-height: 1.25;
@@ -1728,7 +1725,7 @@ a.structure-footer__link:hover {
 }
 .tst-railWho b {
   display: block;
-  font-family: var(--font-neuePower);
+  font-family: var(--font-hanken);
   font-weight: 500;
   font-size: 14px;
   line-height: 1.25;
@@ -2647,7 +2644,7 @@ cal-modal-box iframe {
 .booking-card .booking-heading {
   padding-left: 0;
   margin-top: 16px;
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(38px, 5.8vw, 84px);
   line-height: 0.92;
@@ -2676,7 +2673,7 @@ cal-modal-box iframe {
   background-color: var(--brand-surface-alt, #f3e6d5);
   border: 1px solid #e2cdb8;
   color: var(--brand-bg-dark, #800020);
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 500;
   font-size: 12px;
   line-height: 1;
@@ -2728,7 +2725,7 @@ cal-modal-box iframe {
 .booking-intro {
   margin: 0;
   max-width: 16em;
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 500;
   font-size: clamp(26px, 2.4vw, 34px);
   line-height: 1.1;
@@ -2766,7 +2763,7 @@ cal-modal-box iframe {
 }
 .booking-step__title {
   margin: 0;
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 500;
   font-size: 22px;
   line-height: 1.15;
@@ -2775,7 +2772,7 @@ cal-modal-box iframe {
 }
 .booking-step__desc {
   margin: 8px 0 0;
-  font-family: var(--font-nohemi), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.55;
@@ -2792,7 +2789,7 @@ cal-modal-box iframe {
   margin-top: 40px;
   padding-top: 24px;
   border-top: 1px solid #eadfd4;
-  font-family: var(--font-nohemi), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-size: 15px;
   line-height: 1.4;
   color: #6e2a3b;
@@ -2808,7 +2805,7 @@ cal-modal-box iframe {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 500;
   font-size: 16px;
   color: var(--brand-bg-dark, #800020);
@@ -2863,7 +2860,7 @@ cal-modal-box iframe {
    ========================================================================== */
 #start-a-project .u-lede {
   margin-top: 16px;
-  font-family: var(--font-neuePower), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 500;
   font-size: clamp(20px, 1.8vw, 26px);
   line-height: 1.18;
@@ -2894,7 +2891,7 @@ cal-modal-box iframe {
 
 #start-a-project .project-step__text {
   margin: 0;
-  font-family: var(--font-nohemi), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(16px, 1.18vw, 18px);
   line-height: 1.7;
@@ -3028,8 +3025,4 @@ cal-modal-box iframe {
   ascent-override: 95.87%;
   descent-override: 29.11%;
   line-gap-override: 0%;
-}
-:root {
-  --font-offBit: "FK Raster Roman Compact", "FK Raster Fallback", "Departure Mono", ui-monospace, monospace;
-  --font-offBit101: "FK Raster Roman Compact", "FK Raster Fallback", "Departure Mono", ui-monospace, monospace;
 }

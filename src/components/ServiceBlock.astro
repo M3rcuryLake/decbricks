@@ -35,7 +35,7 @@ const isEven = index % 2 === 0;
     aria-hidden="true"
   >
     <span
-      class="absolute top-70 -left-7 font-offBit text-[275px] leading-[0.98] font-normal whitespace-nowrap text-purple/5 uppercase lg:top-75 lg:text-[310px] xl:top-95 xl:-left-10 xl:text-[390px] 3xl:top-125 3xl:text-[500px] 4xl:top-145 4xl:-left-15 4xl:text-[580px]"
+      class="absolute top-70 -left-7 font-display text-[275px] leading-[0.98] font-normal whitespace-nowrap text-purple/5 uppercase lg:top-75 lg:text-[310px] xl:top-95 xl:-left-10 xl:text-[390px] 3xl:top-125 3xl:text-[500px] 4xl:top-145 4xl:-left-15 4xl:text-[580px]"
     >
       {service.number}
     </span>
@@ -46,7 +46,7 @@ const isEven = index % 2 === 0;
     <div class="flex flex-col lg:grid lg:grid-cols-2 lg:gap-x-25">
       <div>
         <p
-          class="u-kicker flex items-center gap-15 font-neuePower text-[12px] leading-none text-darkPurple uppercase lg:gap-10 xl:text-[14px] 3xl:text-[16px] 4xl:text-[18px]"
+          class="u-kicker flex items-center gap-15 font-hanken text-[12px] leading-none text-darkPurple uppercase lg:gap-10 xl:text-[14px] 3xl:text-[16px] 4xl:text-[18px]"
         >
           <svg
             class="svgs-doubleSlash w-15 shrink-0 text-purple xl:w-20 4xl:w-25"
@@ -66,14 +66,14 @@ const isEven = index % 2 === 0;
         </p>
         <h2
           id={`${service.id}-heading`}
-          class="u-h2 mt-5 pl-30 font-neuePower text-[22px] leading-[0.88] font-bold text-darkPurple uppercase lg:mt-10 lg:pl-0 lg:text-[36px] xl:text-[44px] 3xl:mt-15 3xl:text-[52px] 4xl:text-[60px]"
+          class="u-h2 mt-5 pl-30 font-hanken text-[22px] leading-[0.88] font-bold text-darkPurple uppercase lg:mt-10 lg:pl-0 lg:text-[36px] xl:text-[44px] 3xl:mt-15 3xl:text-[52px] 4xl:text-[60px]"
         >
           {service.title}
         </h2>
       </div>
       <div class="lg:max-w-480">
         <p
-          class="mt-15 font-neuePower text-[16px] leading-[1.1] font-medium text-darkPurple lg:mt-0 lg:leading-[1.05] xl:text-[18px] 3xl:text-[20px] 4xl:text-[22px]"
+          class="mt-15 font-hanken text-[16px] leading-[1.1] font-medium text-darkPurple lg:mt-0 lg:leading-[1.05] xl:text-[18px] 3xl:text-[20px] 4xl:text-[22px]"
         >
           {service.lead}
         </p>
@@ -82,7 +82,7 @@ const isEven = index % 2 === 0;
             <p
               class:list={[
                 pIdx === 0 ? 'mt-45 lg:mt-25 xl:mt-30 3xl:mt-40' : 'mt-15 lg:mt-16',
-                'font-nohemi text-[16px] leading-[22px] text-darkPurple lg:max-w-455 lg:text-[14px] lg:leading-[20px] 3xl:text-[16px] 3xl:leading-[22px]',
+                'font-hanken text-[16px] leading-[22px] text-darkPurple lg:max-w-455 lg:text-[14px] lg:leading-[20px] 3xl:text-[16px] 3xl:leading-[22px]',
               ]}
               set:html={brandify(paragraph)}
             />
@@ -93,7 +93,7 @@ const isEven = index % 2 === 0;
     <ul class="mt-30 flex flex-col gap-4 lg:mt-0 lg:grid lg:grid-cols-2 lg:gap-x-25 lg:gap-y-10">
       {
         service.capabilities.map((capability) => (
-          <li class="parts-serviceBlock__capChip flex items-center gap-7 rounded-l-[18px] rounded-br-12 bg-sage px-15 font-nohemi text-[14px] text-[#2F3A1E] lg:gap-15 lg:rounded-l-20 lg:rounded-br-16 lg:px-25 xl:rounded-l-[23px] xl:rounded-br-20 xl:text-[16px] 3xl:rounded-l-[25px] 3xl:text-[18px] 4xl:gap-25 4xl:rounded-l-30 4xl:rounded-br-24 4xl:px-35 4xl:text-[20px]">
+          <li class="parts-serviceBlock__capChip flex items-center gap-7 rounded-l-[18px] rounded-br-12 bg-sage px-15 font-hanken text-[14px] text-[#2F3A1E] lg:gap-15 lg:rounded-l-20 lg:rounded-br-16 lg:px-25 xl:rounded-l-[23px] xl:rounded-br-20 xl:text-[16px] 3xl:rounded-l-[25px] 3xl:text-[18px] 4xl:gap-25 4xl:rounded-l-30 4xl:rounded-br-24 4xl:px-35 4xl:text-[20px]">
             <svg
               class="svgs-cross w-8 shrink-0 text-purple"
               viewBox="0 0 12 12"
@@ -136,12 +136,12 @@ const isEven = index % 2 === 0;
         'parts-serviceBlock__actionRow mt-25 flex items-center justify-between gap-12 pt-15',
       ]}
     >
-      <span class="parts-serviceBlock__index font-offBit101 text-darkPurple uppercase">
+      <span class="parts-serviceBlock__index font-display text-darkPurple uppercase">
         {service.number} / 07
       </span>
       <a
         href={`/contact?service=${service.id}`}
-        class="parts-serviceBlock__cta inline-flex items-center gap-6 font-neuePower leading-none font-medium text-darkPurple uppercase transition-colors duration-200"
+        class="parts-serviceBlock__cta inline-flex items-center gap-6 font-hanken leading-none font-medium text-darkPurple uppercase transition-colors duration-200"
       >
         <span>Discuss {service.navLabel}</span>
         <span aria-hidden="true">-&gt;</span>
